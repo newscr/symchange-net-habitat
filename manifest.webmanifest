@@ -1,0 +1,29 @@
+{
+  "name": "SymChange net habitat",
+  "short_name": "Net habitat",
+  "description": "Habitat at mist nets: net centre, photos to the four directions and of the canopy, four trees. Works without a connection and uploads when the device is online.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#14171B",
+  "theme_color": "#14171B",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
